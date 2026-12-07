@@ -13,7 +13,7 @@ The public release can be used in five ways:
 | Local terminal | A configured model credential | The complete Agentic Loop and terminal-backed user interaction without Lark or a robot |
 | Feishu/Lark channel | App credentials, authorized users, and a configured model | Per-user Harness sessions, cards, images, clarification, and notifications |
 | Harness library | A model and model-visible Tools | Agentic Loop, Context, Tool Protocol, Memory, Skills, hooks, and logs |
-| Simulator | A LIBERO or RoboTwin 2.0 environment and primitive policy | Observation projection, policy-backed Tool integration, and evaluator wiring |
+| Simulator | A supported simulator environment (LIBERO, RoboTwin 2.0, RoboCasa, BEHAVIOR-1K, LHPR-VLN, or SuperNav) and policy or discrete actions | Observation projection, Tool integration, and evaluator wiring |
 | Physical robot | Robot SDK adapters, sensing, policies, Scene Graph, and post-execution evidence | The same runtime and public interfaces used in simulation |
 
 The root launcher maps these paths to four modes:
@@ -84,7 +84,7 @@ the simulation guide before running this command:
 
 The factory connects the benchmark episode, primitive policy Tools,
 Observation provider, and evaluator. See [Simulation](../reference/simulation.md)
-for the LIBERO and RoboTwin 2.0 adapter boundaries.
+for the supported simulation adapter and JSON-RPC transport boundaries.
 
 ### Connect a physical robot
 

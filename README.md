@@ -69,9 +69,13 @@ authorization, and deployment factories.
 
 ### Simulation
 
-Install either [LIBERO](https://lifelong-robot-learning.github.io/LIBERO/) or
-[RoboTwin 2.0](https://robotwin-platform.github.io/), connect one episode and
-its primitive policies through a Harness factory, then run the commands below.
+Install a supported simulator benchmark ([LIBERO](https://lifelong-robot-learning.github.io/LIBERO/),
+[RoboTwin 2.0](https://robotwin-platform.github.io/),
+[RoboCasa](https://robocasa.ai/),
+[BEHAVIOR-1K / OmniGibson](https://behavior.stanford.edu/),
+LHPR-VLN on [Habitat-Sim](https://aihabitat.org/), or SuperNav on Habitat-GS),
+connect one episode and its primitive policies or discrete actions through a
+Harness factory, then run the commands below.
 `my_runtime.sim:create_harness` is an example import path; implement that
 factory by following the simulation guide before running it. This mode hosts
 the simulator-backed Harness through the Feishu/Lark channel, so configure the
@@ -218,7 +222,7 @@ and their public integration boundaries.
 ```text
 .
 ├── harness/                 # Provider-neutral orchestration runtime
-├── simulation/              # Optional LIBERO and RoboTwin 2.0 interfaces
+├── simulation/              # Optional simulation benchmark adapters and RPC transport
 ├── lark/                    # Optional Feishu/Lark channel
 ├── examples/                # Robot port template
 ├── docs/                    # Documentation site
@@ -257,7 +261,8 @@ Package-local guides are available for the [Harness](harness/README.md),
 ## 🛡️ Scope & Safety Notes
 
 - This repository is a public preview of the provider-neutral Thea Harness,
-  optional LIBERO and RoboTwin 2.0 interfaces, and the Feishu/Lark channel.
+  optional simulation benchmark interfaces (LIBERO, RoboTwin 2.0, RoboCasa,
+  BEHAVIOR-1K, LHPR-VLN, and SuperNav), and the Feishu/Lark channel.
 - A deployment supplies its own model credentials, robot SDK or simulator,
   policies, sensing backends, Scene Graph backend, and post-execution evidence.
 - The Harness is an orchestration layer, not a certified robot safety system.

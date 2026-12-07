@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "thea-simulation"
-version = "0.1.0"
-description = "Optional LIBERO and RoboTwin integrations for Thea"
+version = "0.2.0"
+description = "Optional simulation benchmark adapters and process-isolation transport for Thea"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"

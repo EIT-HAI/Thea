@@ -10,7 +10,7 @@ Tool 执行、执行后评估，以及部署侧向模型提供物理世界证据
 | 本地终端 | 配好的模型凭证 | 完整 Agentic Loop 和终端交互，不需要 Lark 或机器人 |
 | 飞书/Lark 通道 | 应用凭证、授权用户和模型配置 | 按用户隔离的 Harness 会话、卡片、图片、澄清和通知 |
 | Harness library | 一个模型和模型可见的 Tools | Agentic Loop、Context、Tool Protocol、Memory、Skills、hooks 和日志 |
-| 仿真器 | LIBERO 或 RoboTwin 2.0 环境，以及基础策略 | Observation 投影、由策略支撑的 Tool 集成和评估器接入 |
+| 仿真器 | 支持的仿真环境（LIBERO、RoboTwin 2.0、RoboCasa、BEHAVIOR-1K、LHPR-VLN 或 SuperNav）及策略/离散动作 | Observation 投影、Tool 集成和评估器接入 |
 | 真实机器人 | 机器人 SDK 适配器、感知、策略、Scene Graph 和执行后证据 | 与仿真相同的运行时和公开接口 |
 
 根启动脚本把这些路径映射到四种命令模式：
@@ -77,7 +77,7 @@ Tool 执行、执行后评估，以及部署侧向模型提供物理世界证据
 ```
 
 工厂函数负责连接 benchmark episode、基础策略 Tools、Observation provider 和
-评估器。LIBERO 与 RoboTwin 2.0 适配边界见英文
+评估器。各仿真适配与进程隔离 JSON-RPC 传输边界见英文
 [Simulation](../reference/simulation.md)。
 
 ### 连接真实机器人

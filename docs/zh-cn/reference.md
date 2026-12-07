@@ -28,7 +28,7 @@
 
 ## 仿真
 
-[Simulation](../reference/simulation.md) 描述可选 LIBERO 和 RoboTwin 2.0 适配器。
+[Simulation](../reference/simulation.md) 描述可选仿真基准适配器（LIBERO、RoboTwin 2.0、RoboCasa、BEHAVIOR-1K、LHPR-VLN、SuperNav）与进程隔离 JSON-RPC 传输边界。
 Thea 侧提供 Harness 侧适配接口；benchmark 环境、episode 和策略仍由部署侧
 安装和管理。
 

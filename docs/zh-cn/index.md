@@ -63,7 +63,7 @@ cd Thea
 |---|---|
 | `--mode cli` | 在终端中验证 Harness、模型配置和基本工具调用。 |
 | `--mode channel` | 通过 Feishu/Lark 为授权用户提供会话、卡片、图片和澄清工具。 |
-| `--mode simulation` | 用 LIBERO 或 RoboTwin 2.0 这类仿真环境连接基础策略。 |
+| `--mode simulation` | 用 LIBERO、RoboTwin 2.0、RoboCasa、BEHAVIOR-1K、LHPR-VLN 或 SuperNav 等仿真环境连接策略或离散动作。 |
 | `--mode robot` | 通过部署包接入真实机器人 SDK、策略、感知和评估器。 |
 | Python library | 在自己的应用中直接组合 `Harness` 并调用 `run_stream()`。 |
 

@@ -4,7 +4,7 @@ Thank you for contributing to Thea. This repository contains three
 public Python packages:
 
 - `thea-harness`, the provider-neutral runtime for embodied agents;
-- `thea-simulation`, optional LIBERO and RoboTwin benchmark integrations;
+- `thea-simulation`, optional benchmark integrations (LIBERO, RoboTwin 2.0, RoboCasa, BEHAVIOR-1K, LHPR-VLN, and SuperNav) and process-isolation transport;
 - `thea-lark`, the optional Feishu/Lark user channel.
 
 Contributions should keep all three packages portable, deployment-neutral, and
@@ -63,7 +63,7 @@ python -c "import harness, thea_lark, thea_simulation; print(harness.__version__
 | Area | Public responsibility |
 |---|---|
 | `harness/` | Agentic Loop, Context, Tool Definitions and Tool Results, hooks, Observation, Scene Graph interfaces, Evaluation, Memory, Skills, and provider boundaries |
-| `simulation/` | Optional benchmark runtime and LIBERO/RoboTwin adapters built only on public Harness boundaries |
+| `simulation/` | Optional benchmark runtime, process-isolation JSON-RPC transport, and benchmark adapters built only on public Harness boundaries |
 | `lark/` | Feishu/Lark transport, authentication, session ownership, cards, images, and user-interaction tools |
 | Deployment code | Robot SDKs, hardware connections, perception backends, motion policies, evaluator implementations, credentials, and operational configuration |
 

@@ -1,12 +1,26 @@
 """Public API for Thea simulation integrations."""
 
 from thea_simulation.adapters import (
+    BENCHMARK_ADAPTERS,
+    LHPR_VLN_ACTIONS,
+    SUPERNAV_ACTIONS,
+    Behavior1KEpisode,
+    BenchmarkAdapterSpec,
+    LhprVlnEpisode,
     LiberoEpisode,
+    RoboCasaEpisode,
     RoboTwinEpisode,
+    SuperNavEpisode,
+    get_benchmark_adapter,
+    project_behavior1k_observation,
+    project_lhpr_vln_observation,
     project_libero_observation,
+    project_robocasa_observation,
     project_robotwin_observation,
+    project_supernav_observation,
 )
 from thea_simulation.runtime import (
+    DiscreteStepEvaluator,
     SimulationActionPolicy,
     SimulationEpisode,
     SimulationObservationProjector,
@@ -17,23 +31,49 @@ from thea_simulation.runtime import (
     SimulationToolSpec,
     SimulationTransition,
     action_chunk_tool,
+    discrete_action_tool,
+)
+from thea_simulation.transport import (
+    DEFAULT_MAX_REQUEST_BYTES,
+    RemoteSimulationEpisode,
+    SimulationRpcServer,
+    project_remote_observation,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = [
+    "BENCHMARK_ADAPTERS",
+    "DEFAULT_MAX_REQUEST_BYTES",
+    "LHPR_VLN_ACTIONS",
+    "SUPERNAV_ACTIONS",
+    "Behavior1KEpisode",
+    "BenchmarkAdapterSpec",
+    "DiscreteStepEvaluator",
+    "LhprVlnEpisode",
     "LiberoEpisode",
+    "RemoteSimulationEpisode",
+    "RoboCasaEpisode",
     "RoboTwinEpisode",
     "SimulationActionPolicy",
     "SimulationEpisode",
     "SimulationObservationProjector",
+    "SimulationRpcServer",
     "SimulationRunEvidence",
     "SimulationRuntime",
     "SimulationTaskEvaluator",
     "SimulationToolExecutor",
     "SimulationToolSpec",
     "SimulationTransition",
+    "SuperNavEpisode",
     "action_chunk_tool",
+    "discrete_action_tool",
+    "get_benchmark_adapter",
+    "project_behavior1k_observation",
+    "project_lhpr_vln_observation",
     "project_libero_observation",
+    "project_remote_observation",
+    "project_robocasa_observation",
     "project_robotwin_observation",
+    "project_supernav_observation",
 ]
